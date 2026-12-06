@@ -1,0 +1,1 @@
+# starpanel-assets
