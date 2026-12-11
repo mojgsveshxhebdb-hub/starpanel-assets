@@ -2,7 +2,11 @@
   "maintenance": false,
   "title": "UNDER MAINTENANCE",
   "message": "We are upgrading the servers.\nUse the official links below and check back soon.",
-  "telegram": "https://t.me/octamuni_official",
-  "whatsapp": "https://whatsapp.com/channel/0029VbEhA9NEAKWCL6FS6N0k",
-  "updates": "https://youtube.com/@getlikey"
+  "telegram": "https://t.me/gopal_sardar",
+  "whatsapp": "https://whatsapp.com/",
+  "updates": "https://youtube.com/@getlikey",
+  "min_version": 1,
+  "update_title": "NEW UPDATE AVAILABLE",
+  "update_message": "This old version is no longer supported.\nPlease download the latest version to continue.",
+  "update_url": "https://t.me/octamuni_official"
 }
