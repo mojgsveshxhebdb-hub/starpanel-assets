@@ -5,7 +5,7 @@
   "telegram": "https://t.me/octamuni_official",
   "whatsapp": "https://whatsapp.com/channel/0029VbEhA9NEAKWCL6FS6N0k",
   "updates": "https://youtube.com/@getlikey",
-  "min_version": 1,
+  "min_version": 2,
   "update_title": "NEW UPDATE AVAILABLE",
   "update_message": "This old version is no longer supported.\nPlease download the latest version to continue.",
   "update_url": "https://t.me/octamuni_official",
